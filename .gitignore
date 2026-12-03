@@ -1,0 +1,5 @@
+*.src.lua
+-C_Proxy.lua
+.env*
+.vercel/
+node_modules/
